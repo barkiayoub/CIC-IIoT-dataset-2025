@@ -1,0 +1,81 @@
+conf
+====
+
+.. py:module:: conf
+
+.. autoapi-nested-parse::
+
+   Configuration for ML Pipeline documentation.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   conf.project
+   conf.copyright
+   conf.author
+   conf.release
+   conf.extensions
+   conf.autoapi_type
+   conf.autoapi_dirs
+   conf.autoapi_root
+   conf.autoapi_keep_files
+   conf.html_theme
+   conf.exclude_patterns
+   conf.html_static_path
+
+
+Module Contents
+---------------
+
+.. py:data:: project
+   :value: 'ML Pipeline for CIC IIoT Dataset 2025'
+
+
+.. py:data:: copyright
+   :value: '2025, BARKI Ayoub'
+
+
+.. py:data:: author
+   :value: 'BARKI Ayoub'
+
+
+.. py:data:: release
+   :value: '1.0'
+
+
+.. py:data:: extensions
+   :value: ['sphinx.ext.autodoc', 'sphinx.ext.napoleon', 'sphinx.ext.viewcode', 'sphinx_autodoc_typehints',...
+
+
+.. py:data:: autoapi_type
+   :value: 'python'
+
+
+.. py:data:: autoapi_dirs
+   :value: ['../']
+
+
+.. py:data:: autoapi_root
+   :value: 'api'
+
+
+.. py:data:: autoapi_keep_files
+   :value: False
+
+
+.. py:data:: html_theme
+   :value: 'sphinx_rtd_theme'
+
+
+.. py:data:: exclude_patterns
+   :value: ['_build', 'Thumbs.db', '.DS_Store']
+
+
+.. py:data:: html_static_path
+   :value: ['_static']
+
+
